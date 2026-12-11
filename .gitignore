@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+runs/
+corpora/toy_facts/data/
+corpora/toy_facts/v*/
